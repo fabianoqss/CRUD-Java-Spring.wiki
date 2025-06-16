@@ -5,6 +5,8 @@ Este documento tem como objetivo descrever **por que** e **como** cada component
 ## 🧩 Entidades
 
 Nesse Projeto Irei ter 2 Entidades , que irão servir para a minha persitência dos meus Dados.
+- Classe Produto.
+- Classe MovimentoEstoque.
 
 
 ## Relacionamentos das duas Classes
